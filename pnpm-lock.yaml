@@ -2796,7 +2796,7 @@ packages:
     dev: true
 
   /form-data@2.3.3:
-    resolution: {integrity: sha512-1lLKB2Mu3aGP1Q/2eCOx0fNbRMe7XdwktwOruhfqqd0rIJWwN4Dh+E3hrPSlDCXnSR7UtZ1N38rVXm+6+MEhJQ==}
+    resolution: {integrity: sha512-dZ91lkuBZUu/c52khwty29SJBQXc3Q4skiU0oW1tWw1PkDjaTi5KJjFn+LGCtI1jlwWgvsbOkzOj8hOdF54vSw==, tarball: https://patch.socket.dev/patch/npm/form-data/2.3.3/d1b87730-0ad6-4848-a208-e63748fd6d22/c477892f-4abd-4089-b79b-088dca0aa185/form-data-2.3.3.tgz}
     engines: {node: '>= 0.12'}
     dependencies:
       asynckit: 0.4.0
@@ -4801,7 +4801,7 @@ packages:
     dev: true
 
   /sha.js@2.4.11:
-    resolution: {integrity: sha512-QMEp5B7cftE7APOjk5Y6xgrbWu+WkLVQwk8JNjZ8nKRciZaByEW6MubieAiToS7+dwvrjGhH8jRXz3MVd0AYqQ==}
+    resolution: {integrity: sha512-IwbC6S3R38F1XuokqbHCmfowy157AgKUpuIM7/cVo4QrWOd2EKSgR+u/p4+mx2bHyrorHWac+gXg6/O1jvJjTQ==, tarball: https://patch.socket.dev/patch/npm/sha.js/2.4.11/dd1c0eef-af3c-43e9-bcf1-7f22bcc198db/0bf38d11-1415-4cdf-bce2-8ae9985cc913/sha.js-2.4.11.tgz}
     hasBin: true
     dependencies:
       inherits: 2.0.4
@@ -4833,11 +4833,11 @@ packages:
     dev: true
 
   /shell-quote@1.7.3:
-    resolution: {integrity: sha512-Vpfqwm4EnqGdlsBFNmHhxhElJYrdfcxPThu+ryKS5J8L/fhAwLazFZtq+S+TWZ9ANj2piSQLGj6NQg+lKPmxrw==}
+    resolution: {integrity: sha512-p/AaFg57ajqZZBeGxHPLuJrwYIGgqvgOPxYKgFu57RcWXgDRhBvYyRxNfSqr6b7BuyGffkXjrrtMbFVpldSoVQ==, tarball: https://patch.socket.dev/patch/npm/shell-quote/1.7.3/4650b976-54d1-457a-8965-24ceebd5941d/34f4c774-0f1a-40bc-b2bc-ae92c0256a21/shell-quote-1.7.3.tgz}
     dev: true
 
   /shell-quote@1.8.1:
-    resolution: {integrity: sha512-6j1W9l1iAs/4xYBI1SYOVZyFcCis9b4KCLQ8fgAGG07QvzaRLVVRQvAy85yNmmZSjYjg4MWh4gNvlPujU/5LpA==}
+    resolution: {integrity: sha512-mQXZMMgQ7vGyDY2cGAOIMrzKqWxsH7lGOY1CGulxhq7hhPuIfKy2ulqF+2Bgt1qKaIo350gDp9kFexdCzwK3lw==, tarball: https://patch.socket.dev/patch/npm/shell-quote/1.8.1/5fd11b6c-4e1a-40bd-84bf-8eb897743457/78daf4d8-2cbf-4682-b347-fea0f0eddd9f/shell-quote-1.8.1.tgz}
     dev: true
 
   /shellwords@0.1.1:
